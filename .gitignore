@@ -16,6 +16,10 @@ node_modules
 
 # Testing
 coverage
+screen_tests/testplane/screens
+tsconfig.json
+screen_tests/testplane.config.ts
+e2e_tests/playwright.config.ts
 
 # Turbo
 .turbo

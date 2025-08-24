@@ -205,3 +205,12 @@ describe('Страница редактирования профиля', functio
         );
     });
 });
+
+function beforeEach(arg0: () => Promise<void>) {
+    throw new Error('Function not implemented.');
+}
+
+
+function expect(errorText: any) {
+    throw new Error('Function not implemented.');
+}
