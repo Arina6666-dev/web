@@ -1,7 +1,3 @@
-// Перед запуском тестов:
-// 1) nvm install 22  
-// 2) npx testplane gui
-
 // Авторизация
 import { login } from './auth';
 describe("Страница входа в ШОК", function() {
@@ -10,7 +6,7 @@ describe("Страница входа в ШОК", function() {
         await this.browser.$('[data-testid="login-email-input"]').waitForDisplayed();
     });
 
-    it("Дефолтное сосотояние страницы входа", async function() {
+    it("Базовое сосотояние страницы входа", async function() {
   
         // Скриншот страницы
         await this.browser.assertView(
